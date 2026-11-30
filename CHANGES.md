@@ -43,7 +43,7 @@ Vše platí na počítači i na mobilu, pokud není uvedeno jinak. Původní des
 ### Galerie
 - Velká fotka (4:3) s jednoduchými šipkami (jen chevron), swipem prstem i myší. Pod ní **jedna řada náhledů bez posuvníku** (posun prstem / tažením myši), aktivní náhled má **oranžové podtržení** (#F29400). Šipky leží přes levý a pravý okraj řady, fotky pod nimi prosvítají (šipka je vidět jen tam, kam se dá řada posunout). Video je v řadě jako náhled s ikonou play.
 - Pod řadou uprostřed **počet fotek a videí** v podobě původní ikony videa z pravého sloupce: číslo a za ním ikona 19 px (fotky `new/ico_image.svg`, videa původní `system/img/ico_camera.svg`); klik skočí na první fotku / video. Původní ikona videa vpravo (`.lypi-naviico .kni-video`) je skrytá, celý řádek jen pokud v něm není nic jiného (např. 3D model).
-- Klik na fotku otevře **lightbox se všemi fotkami (a videem) pod sebou**: scrolluje se, klepnutí/klik fotku zvětší (220 %), na mobilu jde i štípnutí; křížek (na oranžovém kruhu, aby byl vidět i nad bílou fotkou) nebo Esc zavře.
+- Klik na fotku otevře **lightbox se všemi fotkami (a videem) pod sebou**: scrolluje se, klik fotku zvětší (220 %) jen na počítači; **na mobilu jsou všechny fotky vždy na 100 % šířky** a nepotřebují posouvání do stran (klepnutí nic nezvětšuje, zvětšit jde štípnutím); křížek (na oranžovém kruhu, aby byl vidět i nad bílou fotkou) nebo Esc zavře.
 - **Rychlé načtení**: první fotka se zobrazí hned, zbytek se dotahuje později (viz sekce Pro programátora).
 
 ### Popis

@@ -129,7 +129,7 @@
     ['Barevné varianty', 'Bez popisku nad vzorkem, vedle vzorku je název barvy.'],
     ['Cena', 'Je hned pod názvem a barvou, před výčtem předností. Vpravo: nahoře původní cena, pod ní tlačítko KOUPIT TEĎ a za ním akční cena úplně vpravo.'],
     ['Vaše velikost, K porovnání, Doplňky', 'Tři šedá stejně široká tlačítka pod cenou. Nové tlačítko Vaše velikost otevře Geometrii a velikosti.'],
-    ['Galerie', 'Velká fotka a pod ní jedna řada náhledů (posun prstem, tažením myši nebo šipkami přes okraje řady). Aktivní fotka má oranžové podtržení. Klik na fotku otevře všechny fotky pod sebou se zvětšením (křížek na oranžovém kruhu). První fotka se zobrazí hned, zbytek se dotahuje později.'],
+    ['Galerie', 'Velká fotka a pod ní jedna řada náhledů (posun prstem, tažením myši nebo šipkami přes okraje řady). Aktivní fotka má oranžové podtržení. Klik na fotku otevře všechny fotky pod sebou (křížek na oranžovém kruhu), na mobilu vždy na celou šířku bez posouvání do stran. První fotka se zobrazí hned, zbytek se dotahuje později.'],
     ['Počet fotek a videí', 'Pod náhledy (např. 11 fotek, 1 video). Ikona videa se přesunula z pravého sloupce sem.'],
     ['Popis', 'Nadpis Popis a sbalený text s větším písmem. Celý se otevře přes „Více…“ v modálním okně (stejné řešení jako na Alze), rovnou na podrobném textu.'],
     ['Piktogramy', 'Nad nadpisem Popis malý šedý blok Novinky, návody, akce a tipy s pěti malými ikonami: VIP Bikes, Facebook, Instagram, YouTube a Newsletter. Mají barevný přechod a červený ovál Author v rohu (v testovací kopii nikam nevedou).'],
@@ -315,8 +315,10 @@
         if (it.type === 'img') {
           var li = el('img', '', { loading: 'lazy', src: it.full, alt: it.alt });
           f.appendChild(li);
-          // klepnutí / klik přepne zvětšení (na mobilu jde navíc štípnutím)
-          f.addEventListener('click', function () { f.classList.toggle('zoom'); });
+          // klik přepne zvětšení jen na počítači; na mobilu jsou fotky vždy na 100 % šířky (žádné posouvání do stran, zvětšit jde štípnutím)
+          f.addEventListener('click', function () {
+            if (document.documentElement.clientWidth > 840) f.classList.toggle('zoom');
+          });
         } else {
           f.innerHTML = '<iframe class="ng-video" loading="lazy" src="' + it.embed + '" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
         }

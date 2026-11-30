@@ -609,3 +609,9 @@ html[data-design="new"] #kb-dostupnost table tr.dstp-prodejce > td:nth-child(2):
 @media only screen and (max-width: 840px) {
   html[data-design="new"] #kb-dostupnost tr.dstp-varianta > td.ng-vr-name { max-width: 100%; overflow-wrap: anywhere; }
 }
+
+/* ---------- v1.47: lightbox na mobilu – všechny fotky vždy na 100 % šířky okna (bez vodorovného posouvání) ---------- */
+@media only screen and (max-width: 840px) {
+  .ng-lb-fig, .ng-lb-fig.zoom { overflow: hidden; max-width: 100%; }
+  .ng-lb-fig img, .ng-lb-fig.zoom img { width: 100%; max-width: 100%; cursor: default; }
+}
