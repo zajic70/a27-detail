@@ -96,6 +96,11 @@ Vše platí na počítači i na mobilu, pokud není uvedeno jinak. Původní des
 - Náhled videa se tahá z `img.youtube.com` (jediný externí obrázek).
 - Zůstávají externí skripty původního webu (Smartsupp chat, cookie lišta, GDPR) – lokálně se načítají živě.
 
+## K doplnění při revizi (zatím není hotové, v testovací kopii se neřeší)
+
+- **IČO:** doplnit IČO na web a při revizi ověřit, že je i na ostrém Author webu tam, kde má být.
+- **Pořadí obrázků:** udělat nový XML na pořadí obrázků (kromě nového detailu produktu).
+
 ## Spuštění
 
 Stránku **neotvírat dvojklikem (file://)**: ikony jsou v CSS přes `mask-image` a Chrome je z file:// blokuje (chybí ikonky, galerie je prázdná). Spustit `start.bat` (lokální server na http://localhost:8080/index.html). Online: https://zajic70.github.io/a27-detail/
